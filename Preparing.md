@@ -1,4 +1,4 @@
-#### Hello everyone! So, i made the community made "plugin" for python to use functionality of the whitelists
+Hello everyone! So, i made the community made "plugin" for python to use functionality of the whitelists
 > WARNING: This is **not a real plugin**, you need to** install file with plugin first**!
     Also, this only supports **username and password whitelists**, but i will inplement this soon anyway (this means you cant add, remove, whitelist and blacklist people in hwid or ip whitelists)
 # Preparing
