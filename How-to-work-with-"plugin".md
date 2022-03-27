@@ -20,9 +20,9 @@ pip install requests
 ```
 ***
 # Commands
-#### All commands from this message to other message, that says "End of private key requirement cmds" requires to have private key set up. (ohhh my bad english strikes again)
+> All commands from this message to other message, that says "End of private key requirement cmds" requires to have private key set up. (ohhh my bad english strikes again)
 ### Reminder
->Almost every command can return json code, that you can use to get the info about the action
+> Almost every command can return json code, that you can use to get the info about the action
 ```python
 json = #command
 print(json)
@@ -81,7 +81,7 @@ Example:
 yaris.whitelist_user("Sidge")
 ```
 
-#### End of private key requirement cmds
+> End of private key requirement cmds
 ## log_in(username, password)
 The name of the command explains itself
 Example:
