@@ -1,1 +1,1 @@
-Welcome to the yaris-example wiki!
+Welcome to home menu lol
